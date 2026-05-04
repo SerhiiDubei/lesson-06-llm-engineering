@@ -1,0 +1,55 @@
+Meeting: Planning New Dashboard Project — Detailed Discussion
+
+Anna (leader): Good day, team. We have a new project — developing an analytics dashboard for our customers. This is a high-priority initiative for Q2. Let's distribute the work and discuss the timeline.
+
+First, let's talk about the frontend. Ivan, I want you to take on UI design. We need mockups for the dashboard, user profile page, and settings page. The mockups should be ready by Friday, 2026-04-25. Can you do it?
+
+Ivan: Yes, of course. That's realistic. I'll also create a design system document with colors, typography, and components.
+
+Anna: Great. That's more than I expected, but excellent. We'll also need a prototype. Can you build an interactive prototype in Figma by next Wednesday?
+
+Ivan: Sure, I can have the prototype ready by Wednesday, 2026-04-23.
+
+Anna: Perfect. Now, Martin, you'll be working on backend API for users. I need three endpoints: list of users with pagination, creation with validation, and deletion with soft delete. The API should follow RESTful standards and include proper error handling. Deadline — Friday, 2026-04-25.
+
+Martin: OK, I understand. I'll also add API documentation using Swagger. But I need clarification on authentication — should I use JWT or OAuth2?
+
+Anna: Good question. Let's use JWT for now, simple and efficient. We can upgrade to OAuth2 later if needed. Put that in the documentation.
+
+Martin: Understood. It will be done by Friday.
+
+Anna: Excellent. Now, David, I need you to set up the CI/CD pipeline. We need automated testing, linting, and deployment to staging. Set this up by next Thursday, 2026-04-24.
+
+David: I can handle that. I'll use GitHub Actions for CI/CD. Should I also set up code coverage monitoring?
+
+Anna: Yes, please. Aim for at least 80% coverage.
+
+David: Got it. Will have it ready by Thursday.
+
+Anna: And one more thing — code review is mandatory before any merge to main. Everyone agrees? This is non-negotiable.
+
+Team: Yes, of course. We agree.
+
+Anna: Good. We also need to decide on the tech stack. For the frontend, we'll use React 18 with TypeScript. For state management, Redux Toolkit. For styling, Tailwind CSS. These decisions are firm.
+
+Ivan: What about components library? Should I use Material-UI or build custom components?
+
+Anna: Build custom components based on the design system. We want a unique look. Material-UI is too generic.
+
+Ivan: Understood. I'll build everything custom.
+
+Anna: Sarah, you'll be responsible for testing. We need unit tests for API endpoints and integration tests for critical user flows. Start writing tests by Monday, 2026-04-21.
+
+Sarah: I'll set up the testing framework this weekend. We'll use Jest and Supertest for backend tests, and React Testing Library for frontend. I'll have a testing plan ready by Monday.
+
+Anna: Great. Let's also schedule code review sessions. We'll do peer reviews on Wednesdays at 2 PM starting next week.
+
+Martin: Should we also have architectural review for major changes?
+
+Anna: Yes, good idea. Any changes to the API structure or database schema need architectural review. I'll be doing those reviews myself.
+
+Anna: One last thing — deployment to production is scheduled for June 1st, 2026. That gives us about 5 weeks. We need to plan for load testing, security audit, and user acceptance testing before that.
+
+David: I'll start planning the load testing strategy. We should simulate at least 10,000 concurrent users.
+
+Anna: Perfect. Let's have a detailed project plan ready by Monday. Everyone contributes your timelines. Meeting finished. Good work, team. Thank you.

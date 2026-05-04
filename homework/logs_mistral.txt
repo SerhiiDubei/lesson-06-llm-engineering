@@ -1,0 +1,182 @@
+DETAILED EVALUATION LOGS
+====================================================================================================
+
+================================================================================
+DETAILED EVALUATION: simple_meeting/v9.0
+================================================================================
+
+[STRUCTURE]
+  Valid: True
+
+[NAME RECOGNITION]
+  Found: set() (0 owners)
+  Correct: set() (0/4)
+  Hallucinated: set() (0)
+  Accuracy: 0.0%
+
+[FIELD COMPLETENESS]
+  Total tasks extracted: 0
+  With owner: 0/0
+  With task: 0/0
+  With deadline: 0/0
+  All 3 fields: 0/0
+
+[SUMMARY]
+  Response length: 45 chars
+
+[RAW MODEL OUTPUT]
+{
+  "summary": "",
+  "tasks": [],
+  "decisions": []
+}
+
+================================================================================
+DETAILED EVALUATION: simple_meeting/v13.0
+================================================================================
+
+[STRUCTURE]
+  Valid: True
+
+[NAME RECOGNITION]
+  Found: set() (0 owners)
+  Correct: set() (0/4)
+  Hallucinated: set() (0)
+  Accuracy: 0.0%
+
+[FIELD COMPLETENESS]
+  Total tasks extracted: 0
+  With owner: 0/0
+  With task: 0/0
+  With deadline: 0/0
+  All 3 fields: 0/0
+
+[SUMMARY]
+  Response length: 45 chars
+
+[RAW MODEL OUTPUT]
+{
+  "summary": "",
+  "tasks": [],
+  "decisions": []
+}
+
+================================================================================
+DETAILED EVALUATION: technical_sync/v9.0
+================================================================================
+
+[STRUCTURE]
+  Valid: True
+
+[NAME RECOGNITION]
+  Found: set() (0 owners)
+  Correct: set() (0/4)
+  Hallucinated: set() (0)
+  Accuracy: 0.0%
+
+[FIELD COMPLETENESS]
+  Total tasks extracted: 0
+  With owner: 0/0
+  With task: 0/0
+  With deadline: 0/0
+  All 3 fields: 0/0
+
+[SUMMARY]
+  Response length: 45 chars
+
+[RAW MODEL OUTPUT]
+{
+  "summary": "",
+  "tasks": [],
+  "decisions": []
+}
+
+================================================================================
+DETAILED EVALUATION: technical_sync/v13.0
+================================================================================
+
+[STRUCTURE]
+  Valid: True
+
+[NAME RECOGNITION]
+  Found: set() (0 owners)
+  Correct: set() (0/4)
+  Hallucinated: set() (0)
+  Accuracy: 0.0%
+
+[FIELD COMPLETENESS]
+  Total tasks extracted: 0
+  With owner: 0/0
+  With task: 0/0
+  With deadline: 0/0
+  All 3 fields: 0/0
+
+[SUMMARY]
+  Response length: 45 chars
+
+[RAW MODEL OUTPUT]
+{
+  "summary": "",
+  "tasks": [],
+  "decisions": []
+}
+
+================================================================================
+DETAILED EVALUATION: chaotic_standup/v9.0
+================================================================================
+
+[STRUCTURE]
+  Valid: True
+
+[NAME RECOGNITION]
+  Found: set() (0 owners)
+  Correct: set() (0/4)
+  Hallucinated: set() (0)
+  Accuracy: 0.0%
+
+[FIELD COMPLETENESS]
+  Total tasks extracted: 0
+  With owner: 0/0
+  With task: 0/0
+  With deadline: 0/0
+  All 3 fields: 0/0
+
+[SUMMARY]
+  Response length: 45 chars
+
+[RAW MODEL OUTPUT]
+{
+  "summary": "",
+  "tasks": [],
+  "decisions": []
+}
+
+================================================================================
+DETAILED EVALUATION: chaotic_standup/v13.0
+================================================================================
+
+[STRUCTURE]
+  Valid: True
+
+[NAME RECOGNITION]
+  Found: set() (0 owners)
+  Correct: set() (0/4)
+  Hallucinated: set() (0)
+  Accuracy: 0.0%
+
+[FIELD COMPLETENESS]
+  Total tasks extracted: 0
+  With owner: 0/0
+  With task: 0/0
+  With deadline: 0/0
+  All 3 fields: 0/0
+
+[SUMMARY]
+  Response length: 45 chars
+
+[RAW MODEL OUTPUT]
+{
+  "summary": "",
+  "tasks": [],
+  "decisions": []
+}

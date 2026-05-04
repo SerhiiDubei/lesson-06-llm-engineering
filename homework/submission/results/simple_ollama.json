@@ -1,0 +1,48 @@
+{
+  "summary": "Planning Project Dashboard — Detailed Discussion",
+  "tasks": [
+    {
+      "owner": "Іван",
+      "task": "Create UI design for dashboard, user profile page and settings page. Designs to be ready by 2026-04-25.",
+      "deadline": "2026-04-25"
+    },
+    {
+      "owner": "Іван",
+      "task": "Create interactive prototype in Figma by 23rd April, 2026.",
+      "deadline": "2026-04-23"
+    },
+    {
+      "owner": "Мартин",
+      "task": "Develop backend API for users with three endpoints: list of users with pagination, creation with validation and deletion with soft delete. API to follow RESTful standards and handle errors correctly. Deadline — 25th April, 2026.",
+      "deadline": "2026-04-25"
+    },
+    {
+      "owner": "Мартин",
+      "task": "Add Swagger documentation to API.",
+      "deadline": null
+    },
+    {
+      "owner": "Давід",
+      "task": "Set up CI/CD pipeline with automated testing, linting and deployment on staging. To be done by 24th April, 2026.",
+      "deadline": "2026-04-24"
+    },
+    {
+      "owner": "Давід",
+      "task": "Set up code coverage monitoring.",
+      "deadline": null
+    },
+    {
+      "owner": "Сара",
+      "task": "Write test plans for unit tests for API endpoints and integration tests for critical user flows. To start writing by 21st April, 2026.",
+      "deadline": "2026-04-21"
+    }
+  ],
+  "decisions": [
+    "Use React 18 with TypeScript and Redux Toolkit for frontend.",
+    "Use Tailwind CSS for styling.",
+    "Build custom components instead of using Material-UI.",
+    "Perform code review before any merge to main. All agree.",
+    "Perform architectural review for major changes in the structure of API or database by Anna herself.",
+    "Deployment to production planned for 1st June, 2026."
+  ]
+}

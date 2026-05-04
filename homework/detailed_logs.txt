@@ -1,0 +1,335 @@
+DETAILED EVALUATION LOGS
+====================================================================================================
+
+================================================================================
+DETAILED EVALUATION: simple_meeting/v9.0
+================================================================================
+
+[STRUCTURE]
+  Valid: True
+
+[NAME RECOGNITION]
+  Found: {'Давід', 'Іван', 'Мартин', 'Сара'} (4 owners)
+  Correct: {'Іван', 'Давід', 'Мартин', 'Сара'} (4/4)
+  Hallucinated: set() (0)
+  Accuracy: 100.0%
+
+[FIELD COMPLETENESS]
+  Total tasks extracted: 5
+  With owner: 5/5
+  With task: 5/5
+  With deadline: 5/5
+  All 3 fields: 5/5
+
+[SUMMARY]
+  Response length: 1048 chars
+
+[RAW MODEL OUTPUT]
+{
+  "summary": "Зустріч була присвячена плануванню проекту розробки аналітичного dashboard.",
+  "tasks": [
+    {
+      "owner": "Іван",
+      "task": "створити макети для dashboard, сторінки профілю користувача та сторінки налаштувань",
+      "deadline": "2026-04-25"
+    },
+    {
+      "owner": "Іван",
+      "task": "створити інтерактивний прототип у Figma",
+      "deadline": "2026-04-23"
+    },
+    {
+      "owner": "Мартин",
+      "task": "розробити backend API для користувачів",
+      "deadline": "2026-04-25"
+    },
+    {
+      "owner": "Давід",
+      "task": "налаштувати CI/CD pipeline",
+      "deadline": "2026-04-24"
+    },
+    {
+      "owner": "Сара",
+      "task": "почати писати unit тести для API endpoint'ів та інтеграційні тести для критичних user flows",
+      "deadline": "2026-04-21"
+    }
+  ],
+  "decisions": [
+    "Використаємо JWT для аутентифікації наразі.",
+    "Для frontend використаємо React 18 з TypeScript, Redux Toolkit для управління станом та Tailwind CSS для стилізації.",
+    "Код review обов'язковий перед будь-яким merge до main.",
+    "Будь-які зміни до структури API або бази даних потребують архітектурної review.",
+    "Розгортання на production заплановано на 1 червня 2026."
+  ]
+}
+
+================================================================================
+DETAILED EVALUATION: simple_meeting/v13.0
+================================================================================
+
+[STRUCTURE]
+  Valid: True
+
+[NAME RECOGNITION]
+  Found: {'Давід', 'Іван', 'Мартин', 'Сара'} (4 owners)
+  Correct: {'Іван', 'Давід', 'Мартин', 'Сара'} (4/4)
+  Hallucinated: set() (0)
+  Accuracy: 100.0%
+
+[FIELD COMPLETENESS]
+  Total tasks extracted: 5
+  With owner: 5/5
+  With task: 5/5
+  With deadline: 5/5
+  All 3 fields: 5/5
+
+[SUMMARY]
+  Response length: 1128 chars
+
+[RAW MODEL OUTPUT]
+{
+  "summary": "Обговорено розподіл завдань для проекту розробки аналітичного dashboard.",
+  "tasks": [
+    {
+      "owner": "Іван",
+      "task": "створити макети для dashboard, сторінки профілю користувача та сторінки налаштувань",
+      "deadline": "2026-04-25"
+    },
+    {
+      "owner": "Іван",
+      "task": "створити інтерактивний прототип у Figma",
+      "deadline": "2026-04-23"
+    },
+    {
+      "owner": "Мартин",
+      "task": "розробити backend API для користувачів з трьома endpoint'ами",
+      "deadline": "2026-04-25"
+    },
+    {
+      "owner": "Давід",
+      "task": "налаштувати CI/CD pipeline з автоматизованою перевіркою, linting та розгортанням на staging",
+      "deadline": "2026-04-24"
+    },
+    {
+      "owner": "Сара",
+      "task": "почати писати unit тести для API endpoint'ів та інтеграційні тести для критичних user flows",
+      "deadline": "2026-04-21"
+    }
+  ],
+  "decisions": [
+    "Використати JWT для аутентифікації наразі.",
+    "Frontend використовуватиме React 18 з TypeScript, Redux Toolkit для управління станом і Tailwind CSS для стилізації.",
+    "Будувати власні компоненти на основі дизайн-системи.",
+    "Архітектурна review потрібна для великих змін до структури API або бази даних.",
+    "Розгортання на production заплановано на 1 червня 2026."
+  ]
+}
+
+================================================================================
+DETAILED EVALUATION: technical_sync/v9.0
+================================================================================
+
+[STRUCTURE]
+  Valid: True
+
+[NAME RECOGNITION]
+  Found: {'Софія', 'Марк', 'Петро'} (3 owners)
+  Correct: set() (0/4)
+  Hallucinated: {'Софія', 'Марк', 'Петро'} (3)
+  Accuracy: 0.0%
+
+[FIELD COMPLETENESS]
+  Total tasks extracted: 4
+  With owner: 4/4
+  With task: 4/4
+  With deadline: 4/4
+  All 3 fields: 4/4
+
+[SUMMARY]
+  Response length: 667 chars
+
+[RAW MODEL OUTPUT]
+{
+  "summary": "Команда обговорила архітектуру нового мікросервісу, рішення та завдання щодо Proof-of-Concept.",
+  "tasks": [
+    {
+      "owner": "Софія",
+      "task": "зробити PoC",
+      "deadline": "2026-04-24"
+    },
+    {
+      "owner": "Петро",
+      "task": "підготувати базову специфікацію по message schema",
+      "deadline": "2026-04-23"
+    },
+    {
+      "owner": "Софія",
+      "task": "організувати архітектурне ревью",
+      "deadline": "2026-04-25"
+    },
+    {
+      "owner": "Марк",
+      "task": "прийти на обговорення параметрів стрес-тестування",
+      "deadline": "2026-04-24"
+    }
+  ],
+  "decisions": [
+    "мігруємо на Kafka",
+    "MongoDB залишається, Kafka тільки для event streaming",
+    "деплой нового сервісу через Kubernetes",
+    "моніторинг через Prometheus і Grafana"
+  ]
+}
+
+================================================================================
+DETAILED EVALUATION: technical_sync/v13.0
+================================================================================
+
+[STRUCTURE]
+  Valid: True
+
+[NAME RECOGNITION]
+  Found: {'Софія', 'Марк', 'Петро'} (3 owners)
+  Correct: set() (0/4)
+  Hallucinated: {'Софія', 'Марк', 'Петро'} (3)
+  Accuracy: 0.0%
+
+[FIELD COMPLETENESS]
+  Total tasks extracted: 4
+  With owner: 4/4
+  With task: 4/4
+  With deadline: 4/4
+  All 3 fields: 4/4
+
+[SUMMARY]
+  Response length: 821 chars
+
+[RAW MODEL OUTPUT]
+{
+  "summary": "Обговорення архітектури нового мікросервісу та запуск PoC для рішення проблеми з latency.",
+  "tasks": [
+    {
+      "owner": "Софія",
+      "task": "Зробити PoC, показати Kafka consumer, producer і базовий flow між сервісами.",
+      "deadline": "2026-04-24"
+    },
+    {
+      "owner": "Петро",
+      "task": "Підготувати базову специфікацію по message schema до середи.",
+      "deadline": "2026-04-23"
+    },
+    {
+      "owner": "Софія",
+      "task": "Організувати архітектурне ревью та підготувати документ з описом підходу.",
+      "deadline": "2026-04-25"
+    },
+    {
+      "owner": "Марк",
+      "task": "Участь в обговоренні параметрів стрес-тесту в четвер о 15:00, потім стрес-тест.",
+      "deadline": null
+    }
+  ],
+  "decisions": [
+    "Мігрируємо на Kafka, MongoDB залишається для persistence, Kafka тільки для event streaming.",
+    "Деплой нового сервісу через Kubernetes.",
+    "Моніторинг через Prometheus і Grafana."
+  ]
+}
+
+================================================================================
+DETAILED EVALUATION: chaotic_standup/v9.0
+================================================================================
+
+[STRUCTURE]
+  Valid: True
+
+[NAME RECOGNITION]
+  Found: {'Іван', 'Петро'} (2 owners)
+  Correct: {'Іван'} (1/4)
+  Hallucinated: {'Петро'} (1)
+  Accuracy: 50.0%
+
+[FIELD COMPLETENESS]
+  Total tasks extracted: 2
+  With owner: 2/2
+  With task: 2/2
+  With deadline: 2/2
+  All 3 fields: 2/2
+
+[SUMMARY]
+  Response length: 425 chars
+
+[RAW MODEL OUTPUT]
+{
+  "summary": "Команда обговорила статус проектів, задачі по дизайну, backend та питання тестування.",
+  "tasks": [
+    {
+      "owner": "Іван",
+      "task": "Написати тікет по багу зі сторінкою профілю",
+      "deadline": null
+    },
+    {
+      "owner": "Петро",
+      "task": "Подивитися код Мартіна, якщо буде час",
+      "deadline": null
+    }
+  ],
+  "decisions": [
+    "Вирішено використовувати JWT для автентифікації.",
+    "Рекомендовано питання про архітектуру обговорити з менеджментом."
+  ]
+}
+
+================================================================================
+DETAILED EVALUATION: chaotic_standup/v13.0
+================================================================================
+
+[STRUCTURE]
+  Valid: True
+
+[NAME RECOGNITION]
+  Found: {'Іван', 'Дмитро', 'Петро'} (3 owners)
+  Correct: {'Іван'} (1/4)
+  Hallucinated: {'Дмитро', 'Петро'} (2)
+  Accuracy: 33.3%
+
+[FIELD COMPLETENESS]
+  Total tasks extracted: 4
+  With owner: 4/4
+  With task: 4/4
+  With deadline: 4/4
+  All 3 fields: 4/4
+
+[SUMMARY]
+  Response length: 559 chars
+
+[RAW MODEL OUTPUT]
+{
+  "summary": "Щоденний standup, команда розробки обговорила поточний стан справ.",
+  "tasks": [
+    {
+      "owner": "Іван",
+      "task": "почати роботи над UI",
+      "deadline": "2023-10-05"
+    },
+    {
+      "owner": "Петро",
+      "task": "глянути на код Мартина",
+      "deadline": null
+    },
+    {
+      "owner": "Дмитро",
+      "task": "розібратися з проблемою індексів в базі даних",
+      "deadline": null
+    },
+    {
+      "owner": "Іван",
+      "task": "написати тікет по багу зі сторінкою профілю",
+      "deadline": null
+    }
+  ],
+  "decisions": [
+    "Використовувати JWT для автентифікації.",
+    "Питання з архітектурою треба вирішити, можливо залучити архітектора."
+  ]
+}

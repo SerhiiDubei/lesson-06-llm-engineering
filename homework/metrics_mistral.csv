@@ -1,0 +1,7 @@
+dataset,version,prompt_desc,structure_valid,structure_issues_count,total_tasks,tasks_with_owner,tasks_with_task,tasks_with_deadline,tasks_with_all_fields,names_found,names_correct_count,names_accuracy,names_hallucinated,latency
+simple_meeting,v9.0,Template Fill: Give empty template to fill,True,0,0,0,0,0,0,set(),0,0.0,set(),9.6
+simple_meeting,v13.0,Template Fill + Ignore Rules: v9.0 + what to skip,True,0,0,0,0,0,0,set(),0,0.0,set(),13.98
+technical_sync,v9.0,Template Fill: Give empty template to fill,True,0,0,0,0,0,0,set(),0,0.0,set(),18.4
+technical_sync,v13.0,Template Fill + Ignore Rules: v9.0 + what to skip,True,0,0,0,0,0,0,set(),0,0.0,set(),7.32
+chaotic_standup,v9.0,Template Fill: Give empty template to fill,True,0,0,0,0,0,0,set(),0,0.0,set(),9.4
+chaotic_standup,v13.0,Template Fill + Ignore Rules: v9.0 + what to skip,True,0,0,0,0,0,0,set(),0,0.0,set(),6.72

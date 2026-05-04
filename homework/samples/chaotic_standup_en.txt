@@ -1,0 +1,21 @@
+Daily Standup — Chaotic Edition
+
+Anna: OK guys, let's be quick, I have another meeting. Ivan, how's it going?
+
+Ivan: Well, design... yeah, I need to do something with the UI, but, you know... maybe there will be some issues with the mockups?
+
+Anna: What do you mean "maybe"? When will it be ready?
+
+Ivan: Well, maybe by Thursday? Or Friday? I'm... [interrupted by Martin]
+
+Martin: Listen, I already have most of the API done, but I'm not sure if everything is tested. I think we need QA to check it? Peter, can you?
+
+Peter: Mmm, when do I need to do this?
+
+Martin: Well, whenever you're free. But don't take this as a task, just if you have time.
+
+Anna: So nothing is actually ready. Look, we need to somehow solve the architecture question. Maybe Dmitry from backend can help someone?
+
+Dmitry: [quietly] I'm looking into it...
+
+Anna: And maybe we should do some security review? But that can be later. OK everyone, we're done.

@@ -1,0 +1,10 @@
+version,prompt_desc,json_valid,tasks_found,tasks_correct,hallucinations,decisions_found,latency
+v1.0,Baseline: Basic definitions and structure,True,0,0,0,0,15.95
+v1.1,With Few-Shot Examples: Added concrete input/output examples,True,0,0,0,0,10.42
+v1.2,With Negative Examples & Explicit Rejection Rules,True,0,0,0,0,10.9
+v2.0,"Restructured: Shorter, more direct, constraint-based",True,0,0,0,0,14.15
+v3.0,Chain-of-Thought: Think step-by-step before extracting,True,0,0,0,0,9.8
+v4.0,Rejection-First: Prohibitions BEFORE extractions,True,6,0,0,0,10.0
+v5.0,"Mechanical Role: Be a strict, emotionless extractor",True,10,0,0,0,11.62
+v6.0,"Constraint Maximalist: Most strict, shortest, most rules",False,0,0,0,0,11.03
+v7.0,Numbered Checklist: Explicit checklist format for clarity,True,10,0,0,0,11.52

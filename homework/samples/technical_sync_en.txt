@@ -1,0 +1,19 @@
+Technical Sync — New Microservice Architecture
+
+Vlad (Tech Lead): Guys, we have a latency problem on the user endpoint. I propose migrating to Event-Driven architecture with Kafka.
+
+Sophia (Backend): OK, let's discuss this. But we need a PoC. Sophia, can you write a proof-of-concept by next Thursday, 2026-04-24? Show me how a Kafka consumer will look.
+
+Sophia: OK, I'll do the PoC. But I need specification from Peter — what message schema should be used.
+
+Peter (Frontend): Hmm, I think we also need to update the REST API for Event-Driven... but that's a complex task. Maybe we can do it in parallel?
+
+Vlad: OK, Peter, you need to sync API specs with Sophia by Wednesday. Deal?
+
+Peter: [hesitantly] Well, I'll try...
+
+Vlad: And Sophia, after the PoC we'll need code review on the entire architecture. Let's plan that for Friday? Plus we need a stress test for 10k RPS. Who does that?
+
+Mark (QA): I can do it, but I need the spec-parameters. Let's discuss this on Thursday?
+
+Vlad: OK, Thursday 3 PM call. Everyone clear? Thanks.
